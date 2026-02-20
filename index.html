@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atelier d'Art | Curadoria de Arte Vintage</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <header class="hero-section d-flex align-items-center">
+        <div class="container text-center">
+            <h1 class="display-1 texto-serifado">Atelier d'Art</h1>
+            <p class="lead texto-limpo">Onde o passado e a criatividade se encontram em cores.</p>
+            <a href="#galeria" class="btn btn-custom mt-4">Explorar Coleção</a>
+        </div>
+    </header>
+    <section id="galeria-viva" class="py-5 bg-white">
+    <div class="container">
+        <h2 class="text-center texto-serifado mb-5">Destaques do Ateliê</h2>
+        
+        <div id="carouselArtes" class="carousel slide carousel-fade shadow-lg" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselArtes" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#carouselArtes" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#carouselArtes" data-bs-slide-to="2"></button>
+            </div>
+
+            <div class="carousel-inner rounded-4">
+                <div class="carousel-item active">
+                    <img src="images/expressão cromatica.jpg" class="d-block w-100 img-carousel" alt="Pintura Moderna">
+                    <div class="carousel-caption d-none d-md-block custom-caption">
+                        <h3 class="texto-serifado">Expressão Cromática</h3>
+                        <p class="texto-limpo">Exploração de pigmentos em tons de lavanda.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images/escultura.jpg" class="d-block w-100 img-carousel" alt="Escultura">
+                    <div class="carousel-caption d-none d-md-block custom-caption">
+                        <h3 class="texto-serifado">Formas Clássicas</h3>
+                        <p class="texto-limpo">A delicadeza do mármore sob luz suave.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="images/aquarela vintage.jpg" class="d-block w-100 img-carousel" alt="Aquarela">
+                    <div class="carousel-caption d-none d-md-block custom-caption">
+                        <h3 class="texto-serifado">Aquarela Vintage</h3>
+                        <p class="texto-limpo">Pinceladas fluidas e românticas.</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselArtes" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon p-3 bg-dark rounded-circle opacity-25" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselArtes" data-bs-slide="next">
+                <span class="carousel-control-next-icon p-3 bg-dark rounded-circle opacity-25" aria-hidden="true"></span>
+            </button>
+        </div>
+    </div>
+</section>
+    <section class="container my-5 py-5">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4 mb-lg-0">
+                <img src="images/imagem de centro.jpg" class="img-fluid rounded-circle shadow-lg border-artistica" alt="O Ateliê">
+            </div>
+            <div class="col-lg-6 ps-lg-5">
+                <h2 class="texto-serifado mb-4">A Curadoria</h2>
+                <p class="texto-limpo">Nossa galeria é especializada em resgatar a delicadeza das artes clássicas. Cada peça é selecionada por sua história, técnica e capacidade de transformar ambientes em refúgios de serenidade.</p>
+                <p class="texto-limpo italic">"A arte limpa a alma da poeira do dia a dia."</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center texto-serifado mb-5">Obras em Destaque</h2>
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                
+                <div class="col">
+                    <div class="card card-arte h-100 border-0">
+                        <div class="overflow-hidden">
+                            <img src="images/aquarela botanica.jpg" class="card-img-top" alt="Arte 1">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title texto-serifado">Aquarela Botânica</h5>
+                            <p class="card-text small text-muted">Pigmentos orgânicos sobre papel algodão.</p>
+                            <button class="btn btn-outline-lilac btn-sm">Ver Obra</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card card-arte h-100 border-0">
+                        <div class="overflow-hidden">
+                            <img src="images/diario de couro.jpg.opdownload" class="card-img-top" alt="Arte 2">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title texto-serifado">Diário de Couro</h5>
+                            <p class="card-text small text-muted">Costura artesanal e papel envelhecido.</p>
+                            <button class="btn btn-outline-lilac btn-sm">Ver Obra</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col">
+                    <div class="card card-arte h-100 border-0">
+                        <div class="overflow-hidden">
+                            <img src="images/texturas classicas.jpg" class="card-img-top" alt="Arte 3">
+                        </div>
+                        <div class="card-body text-center">
+                            <h5 class="card-title texto-serifado">Texturas Clássicas</h5>
+                            <p class="card-text small text-muted">Estudo de luz e sombra em óleo.</p>
+                            <button class="btn btn-outline-lilac btn-sm">Ver Obra</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section id="contato" class="py-5">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-5">
+                <h2 class="texto-serifado mb-4">Entre em Contato</h2>
+                <p class="texto-limpo">Tem alguma dúvida sobre nosso acervo ou deseja encomendar uma peça personalizada? Adoraríamos ouvir você.</p>
+                
+                <div class="mt-4">
+                    <p class="texto-limpo mb-1"><strong>Atelier:</strong> Rua das Camélias, 123 - Vila das Artes</p>
+                    <p class="texto-limpo mb-1"><strong>E-mail:</strong> contato@atelierdart.com</p>
+                    <p class="texto-limpo"><strong>Horário:</strong> Seg - Sex: 09h às 18h</p>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <form id="form-contato" class="p-4 bg-white shadow-sm border-artistica-suave">
+                    <div class="mb-3">
+                        <label for="nome" class="form-label texto-limpo">Nome</label>
+                        <input type="text" class="form-control custom-input" id="nome" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label texto-limpo">E-mail</label>
+                        <input type="email" class="form-control custom-input" id="email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="mensagem" class="form-label texto-limpo">Sua Mensagem</label>
+                        <textarea class="form-control custom-input" id="mensagem" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-custom w-100">Enviar Mensagem</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <footer class="text-center py-4">
+        <p class="texto-limpo small mb-0">&copy; 2026 Atelier d'Art. Criatividade em Cores.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
